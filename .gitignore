@@ -1,0 +1,15 @@
+# 虚拟环境（不提交）
+ai-learning/
+
+# Jupyter 运行时产物
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# 训练过程中生成的数据 / 图片（按需决定是否提交）
+house_prices.csv
+linear_regression.png
+
+# macOS
+.DS_Store
