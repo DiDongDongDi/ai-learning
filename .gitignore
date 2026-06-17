@@ -7,9 +7,9 @@ __pycache__/
 *.pyc
 *.pyo
 
-# 训练过程中生成的数据 / 图片（按需决定是否提交）
-house_prices.csv
-linear_regression.png
+# 各周练习中生成的数据 / 图片（运行 notebook 后自动产生，不需要提交）
+week*/house_prices.csv
+week*/*.png
 
 # macOS
 .DS_Store

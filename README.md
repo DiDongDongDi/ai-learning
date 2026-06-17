@@ -42,9 +42,11 @@ deactivate
 
 ```
 ai-learning/
-├── requirements.txt          # 项目依赖
-├── 通往梦想的路.md            # 学习路线与任务清单
-├── week1_python_basics.ipynb # 第 1 周：NumPy / Pandas / 线性回归
+├── requirements.txt             # 项目依赖
+├── 通往梦想的路.md               # 学习路线与任务清单
+├── week01/                      # 第 1 周：Python 基础验证
+│   └── week1_python_basics.ipynb  # NumPy / Pandas / 线性回归
+├── week02/                      # 第 2 周：环境搭建（待完成）
 └── ...
 ```
 
